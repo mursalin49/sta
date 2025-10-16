@@ -46,7 +46,7 @@ class SelectServiceAreaScreen extends StatelessWidget {
                   color: Colors.grey[300],
                   borderRadius: BorderRadius.circular(16),
                   image: DecorationImage(
-                    image: AssetImage('assets/map_placeholder.png'),
+                    image: AssetImage('assets/images/image0.png'),
                     fit: BoxFit.cover,
                   ),
                 ),

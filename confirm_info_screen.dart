@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:task01/screens/reset_password_screen.dart';
 import '../widgets/button.dart';
 import '../widgets/colors.dart';
 
@@ -87,8 +88,15 @@ class ConfirmInfoScreen extends StatelessWidget {
                 const SizedBox(width: 10),
                 Expanded(
                   child: KoreButton(
-                    text: "Confirm",
-                    onPressed: () {},
+                    text: "Next",
+                    onPressed: () {
+                      Navigator.push(
+                        context,
+                        MaterialPageRoute(
+                          builder: (context) => ResetPasswordScreen(),
+                        ),
+                      );
+                    },
                   ),
                 ),
               ],

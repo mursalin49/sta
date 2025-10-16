@@ -142,7 +142,7 @@ class _VerifyInformationScreenState extends State<VerifyInformationScreen> {
               ClipRRect(
                 borderRadius: BorderRadius.circular(10),
                 child: Image.asset(
-                  "assets/images/U.S._passport_card.jpg", // replace with your image asset
+                  "assets/images/Textfields.png", // replace with your image asset
                   height: 195,
                   width: double.infinity,
                   fit: BoxFit.cover,
